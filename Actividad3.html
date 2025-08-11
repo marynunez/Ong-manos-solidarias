@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <title>ONG Manos Solidarias</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header class="bg-primary text-white text-center p-4">
+        <div class="header-content">
+            <img src="ONG.png" alt="Logo ONG">
+            <div>
+                <div class="header-text">
+                    <h1>ONG Manos Solidarias</h1>
+                    <p>Trabajando juntos por un futuro mejor</p>
+                </div>
+            </div>
+        </div>
+        <nav class="header-buttons">
+            <a href="#bienvenida" class="btn btn-light">Inicio</a>
+            <a href="#noticias" class="btn btn-light">Noticias</a>
+            <a href="#contacto" class="btn btn-light">Contáctanos</a>
+        </nav>
+    </header>
+
+    <main class="container mt-4">
+        <section id="bienvenida">
+            <div class="card">
+                <img src="ONG.jpg" class="card-img-top" alt="Bienvenido a nuestra ONG">
+                <div class="card-body">
+                    <h5 class="card-title">Bienvenido a nuestro ONG</h5>
+                    <p class="card-text">
+                        Nuestra ONG ha lanzado un nuevo programa de apoyo a comunidades vulnerables. Este programa busca proporcionar recursos esenciales y capacitación a quienes más lo necesitan.
+                    </p>
+                    <p class="card-text">¡Únete a nosotros en esta noble causa!</p>
+                </div>
+            </div>
+        </section>
+
+        <div class="sobre mt-5">
+            <section id="sobre-nosotros" class="col-md-6">
+                <h2>Sobre nosotros</h2>
+                <p>ONG Manos Solidarias es una organización sin fines de lucro dedicada a mejorar la calidad de vida de las comunidades más necesitadas. Trabajamos en proyectos de educación, salud, y desarrollo sostenible.</p>
+                <p>Nuestra misión es empoderar a las personas y fomentar un cambio positivo a través de la solidaridad y el trabajo en equipo.</p>
+                <p>Si deseas colaborar con nosotros, puedes hacerlo a través de donaciones o voluntariado. Tu apoyo es fundamental para continuar nuestra labor.</p>
+            </section>
+
+            <section id="mision" class="col-md-6">
+                <h2>¿Qué nos motiva?</h2>
+                <p>Nos motiva la pasión por ayudar a quienes más lo necesitan. Creemos que cada pequeño gesto cuenta y que juntos podemos hacer una gran diferencia en la vida de muchas personas.</p>
+                <p>La solidaridad es el motor que impulsa nuestra organización y nos guía en cada paso que damos.</p>
+            </section>
+        </div>
+
+        <section id="noticias">
+            <div class="news-item">
+                <h3>Últimas noticias</h3>
+                <p>En esta sección encontrarás las últimas noticias y actualizaciones sobre nuestras actividades y proyectos.</p>
+                <p>¡Mantente informado y participa en nuestras iniciativas!</p>
+            </div>
+            <div class="news-item">
+                <h3>Nuevo programa de apoyo comunitario</h3>
+                <p>Hemos lanzado un nuevo programa de apoyo a comunidades vulnerables. Este programa busca proporcionar recursos esenciales y capacitación a quienes más lo necesitan.</p>
+            </div>
+            <div class="news-item">
+                <h3>Campaña de recolección de fondos</h3>
+                <p>Estamos organizando una campaña de recolección de fondos para financiar nuestros proyectos. Tu contribución es vital para continuar nuestra labor.</p>
+            </div>
+            <div class="news-item">
+                <h3>Evento de voluntariado</h3>
+                <p>Próximamente realizaremos un evento de voluntariado. ¡Únete a nosotros y ayuda a hacer una diferencia en la comunidad!</p>
+            </div>
+        </section>
+
+        <section id="contacto" class="mt-5">
+            <h2>Formulario de contacto</h2>
+            <p>Si tienes alguna pregunta o deseas colaborar con nosotros, por favor completa el siguiente formulario:</p>
+            <div class="alert alert-info" role="alert">
+                <strong>Información importante:</strong> Asegúrate de proporcionar un correo electrónico válido para que podamos ponernos en contacto contigo.
+            </div>
+            <form id="contact-form">
+                <div class="mb-3">
+                    <label for="name" class="form-label">Nombre</label>
+                    <input type="text" class="form-control" id="name" required>
+                </div>
+                <div class="mb-3">
+                    <label for="email" class="form-label">Email</label>
+                    <input type="email" class="form-control" id="email" required>
+                </div>
+                <div class="mb-3">
+                    <label for="message" class="form-label">Mensaje</label>
+                    <textarea class="form-control" id="message" rows="3" required></textarea>
+                </div>
+                <button type="submit" class="btn btn-primary">Enviar</button>
+            </form>
+        </section>
+    </main>
+
+    <script src="script.js"></script>
+</body>
+</html>

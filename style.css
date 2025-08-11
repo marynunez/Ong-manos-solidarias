@@ -1,0 +1,274 @@
+
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background-color: #fff;
+    margin: 0;
+    padding: 0;
+    color: #2a7d7d;
+}
+
+
+header.bg-primary {
+    background-color: #92cfd0 ;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 10px 20px;
+    color: white;
+    border-radius: 0 0 15px 15px;
+    flex-wrap: wrap;
+}
+
+.header-content {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+}
+
+.header-content img {
+    height: 60px;
+    width: auto;
+}
+
+.header-text h1 {
+    margin: 0;
+    font-size: 1.5rem;
+}
+
+.header-text p {
+    margin: 0;
+    font-size: 0.9rem;
+}
+
+.header-buttons {
+    display: flex;
+    gap: 15px;
+    flex-wrap: wrap;
+    margin-top: 10px;
+}
+
+.header-buttons a {
+    background-color: rgba(255, 255, 255, 0.4);
+    padding: 8px 20px;
+    border-radius: 20px;
+    color: white;
+    font-weight: 600;
+    font-size: 1rem;
+    text-decoration: none;
+    transition: background-color 0.3s ease, color 0.3s ease;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    white-space: nowrap;
+}
+
+.header-buttons a:hover,
+.header-buttons a:focus {
+    background-color: rgba(255, 255, 255, 0.7);
+    color: #1a1a1a;
+    cursor: pointer;
+    text-decoration: none;
+}
+
+
+#bienvenida {
+    margin-top: 30px;
+    display: flex;
+    justify-content: center;
+}
+
+#bienvenida .card {
+    width: 100%;
+    max-width: 700px;
+    border: none;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.1);
+    border-radius: 15px;
+}
+
+#bienvenida img {
+    border-radius: 15px 15px 0 0;
+    height: 300px;
+    object-fit: cover;
+}
+
+#bienvenida .card-body {
+    background-color: #c9e5e8;
+    padding: 20px;
+    border-radius: 0 0 15px 15px;
+    text-align: center;
+}
+
+#bienvenida .card-title {
+    font-weight: bold;
+    font-size: 1.5rem;
+    color: #4ca7a4;
+}
+
+
+.sobre {
+    display: flex;
+    gap: 20px;
+    flex-wrap: wrap;
+    margin-top: 120px ; 
+}
+
+.sobre section {
+    flex: 1;
+    min-width: 300px;
+    background-color: #c9e5e8;
+    padding: 20px;
+    border-radius: 10px;
+}
+
+
+#noticias {
+    padding: 20px;
+    margin: 40px auto 0;
+    max-width: 700px;
+    text-align: left;
+    margin-top: 120px ;
+}
+
+.news-item {
+    background-color: #f0f8f8;
+    border-radius: 12px;
+    padding: 20px;
+    margin-bottom: 20px;
+    box-shadow: 0 3px 8px rgba(0, 0, 0, 0.1);
+    transition: transform 0.2s ease;
+}
+
+.news-item:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 8px 15px rgba(0, 0, 0, 0.2);
+}
+
+.news-item h3 {
+    color: #2a7d7d;
+    margin-bottom: 10px;
+}
+
+.news-item p {
+    color: #555;
+    line-height: 1.5;
+}
+
+
+#contactanos {
+    max-width: 700px;
+    margin: 40px auto 20px;
+    padding: 20px;
+    background-color: #c9e5e8;
+    border-radius: 15px;
+    box-shadow: 0 3px 10px rgba(0,0,0,0.1);
+    text-align: center;
+    font-weight: 600;
+    font-size: 1.1rem;
+    
+}
+
+#contactanos h2 {
+    font-weight: 700;
+    font-size: 2rem;
+    margin-bottom: 10px;
+    color: #2a7d7d;
+}
+
+#contactanos p {
+    font-weight: 500;
+    font-size: 1.1rem;
+    margin-bottom: 25px;
+    color: #4a7d7d;
+    line-height: 1.4;
+}
+
+
+#contacto {
+    max-width: 700px;
+    margin: 0 auto 60px;
+    background-color: #a7d4d3;
+    border-radius: 15px;
+    padding: 30px 25px;
+    box-shadow: 0 3px 10px rgba(0,0,0,0.1);
+    margin-top: 120px ;
+}
+
+
+#contacto form {
+    display: flex;
+    flex-direction: column;
+    gap: 18px;
+}
+
+#contacto label {
+    font-weight: 700;
+    color: #1f5959;
+    text-transform: capitalize;
+    font-size: 1rem;
+}
+
+#contacto input,
+#contacto textarea {
+    padding: 10px;
+    border-radius: 12px;
+    border: none;
+    background-color: #7db4b5;
+    color: white;
+    font-size: 1rem;
+    resize: vertical;
+    box-shadow: inset 0 1px 3px rgba(0,0,0,0.2);
+    transition: background-color 0.3s ease;
+}
+
+#contacto input::placeholder,
+#contacto textarea::placeholder {
+    color: #dce7e7;
+}
+
+#contacto input:focus,
+#contacto textarea:focus {
+    background-color: #5a8b8b;
+    outline: none;
+}
+
+#contacto button {
+    padding: 12px;
+    border-radius: 20px;
+    border: none;
+    background-color: #4ca7a4;
+    color: white;
+    font-weight: 700;
+    font-size: 1.1rem;
+    cursor: pointer;
+    transition: background-color 0.3s ease;
+}
+
+#contacto button:hover {
+    background-color: #397470;
+}
+
+
+@media (max-width: 768px) {
+    header.bg-primary {
+        flex-direction: column;
+        align-items: flex-start;
+        gap: 15px;
+    }
+
+    .header-buttons {
+        width: 100%;
+        justify-content: center;
+    }
+
+    .sobre {
+        flex-direction: column;
+    }
+
+    #noticias,
+    #contactanos,
+    #contacto {
+        max-width: 90%;
+        margin-left: auto;
+        margin-right: auto;
+    }
+}
